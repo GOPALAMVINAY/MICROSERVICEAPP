@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "servicea", "servicea\servicea.csproj", "{65521336-43E6-4FF6-864C-296F43D1D57B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "serviceb", "serviceb\serviceb.csproj", "{24314A12-4694-41F5-ACA3-21E31AA8E7E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIGATEWAY", "APIGATEWAY\APIGATEWAY.csproj", "{7DFE0C98-D916-4D01-A0B5-4D7F23036F73}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65521336-43E6-4FF6-864C-296F43D1D57B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65521336-43E6-4FF6-864C-296F43D1D57B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65521336-43E6-4FF6-864C-296F43D1D57B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65521336-43E6-4FF6-864C-296F43D1D57B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24314A12-4694-41F5-ACA3-21E31AA8E7E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24314A12-4694-41F5-ACA3-21E31AA8E7E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24314A12-4694-41F5-ACA3-21E31AA8E7E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24314A12-4694-41F5-ACA3-21E31AA8E7E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DFE0C98-D916-4D01-A0B5-4D7F23036F73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DFE0C98-D916-4D01-A0B5-4D7F23036F73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DFE0C98-D916-4D01-A0B5-4D7F23036F73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DFE0C98-D916-4D01-A0B5-4D7F23036F73}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {43BD4667-804D-44B0-8DD2-BAAF538D4F91}
+	EndGlobalSection
+EndGlobal

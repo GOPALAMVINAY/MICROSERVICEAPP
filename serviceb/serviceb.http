@@ -1,0 +1,6 @@
+@serviceb_HostAddress = http://localhost:5038
+
+GET {{serviceb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
